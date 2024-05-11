@@ -11,7 +11,6 @@
 ## 3. Ссылки
 
 - [Метод Крамера в Википедии](https://ru.wikipedia.org/wiki/Метод_Крамера)
-- [Помощь по методу Крамера](https://ru.onlinemschool.com/math/assistance/equation/kramer/)
 
 ## 4. Характеристики продукта
 
